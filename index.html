@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: #1b1b1b;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            color: #FFD700;
+            font-size: 32px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        nav ul li a:hover {
+            color: #FFD700;
+        }
+
+        .designer {
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 80px 10%;
+            flex-wrap: wrap;
+        }
+
+        .hero img {
+            width: 340px;
+            border-radius: 20px;
+            border: 5px solid #FFD700;
+            box-shadow: 0 0 25px #FFD700;
+        }
+
+        .content {
+            max-width: 500px;
+        }
+
+        .content h1 {
+            font-size: 60px;
+            color: #FFD700;
+            margin: 15px 0;
+        }
+
+        .content h2 {
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .content p {
+            line-height: 28px;
+            color: #ddd;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 35px;
+            background: #FFD700;
+            color: black;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: .4s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 40px;
+            color: #FFD700;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #222;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: .4s;
+            border: 2px solid gray;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #FFD700;
+            box-shadow: 0 0 15px #FFD700;
+        }
+
+        #about p {
+            font-size: 18px;
+            line-height: 35px;
+            text-align: center;
+            color: #ddd;
+        }
+
+        #about span {
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        #contact {
+            text-align: center;
+        }
+
+        #contact p {
+            margin: 20px;
+            font-size: 20px;
+        }
+
+        footer {
+            padding: 30px;
+            background: #1b1b1b;
+            text-align: center;
+            color: #FFD700;
+            font-size: 20px;
+        }
+
+        @media(max-width:768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                text-align: center;
+            }
+
+            .hero img {
+                margin-top: 40px;
+                width: 260px;
+            }
+
+            .content h1 {
+                font-size: 45px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <h2 class="logo">Afzal</h2>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <p class="designer">Website Designer</p>
+
+        </nav>
+
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="content">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Afzal</h1>
+
+            <h2>Beginner Website Designer</h2>
+
+            <p>
+
+                I create clean, responsive and modern websites using HTML, CSS and JavaScript.
+                Currently improving my frontend development skills every day.
+
+            </p>
+
+            <a href="#contact" class="btn">Hire Me</a>
+
+        </div>
+
+        <div class="image">
+
+            <img src="image12.png">
+
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+
+            Hi! I'm <span>Afzal</span>, a beginner web designer passionate about creating beautiful and responsive
+            websites.
+
+            I enjoy learning new technologies and improving my frontend development skills every day.
+
+            Currently I'm focusing on HTML, CSS, JavaScript and React to become a professional Frontend Developer.
+
+            I love solving design problems and building attractive user interfaces.
+
+        </p>
+
+    </section>
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="cards">
+
+            <div class="card">HTML5</div>
+
+            <div class="card">CSS3</div>
+
+            <div class="card">JavaScript</div>
+
+            <div class="card">React JS</div>
+
+            <div class="card">Responsive Design</div>
+
+        </div>
+
+    </section>
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Responsive Calculator</h3>
+                <p>Calculator using HTML CSS & JavaScript.</p>
+            </div>
+
+            <div class="card">
+                <h3>Responsive Website</h3>
+                <p>Fully responsive landing page.</p>
+            </div>
+
+            <div class="card">
+                <h3>Shopping Website</h3>
+                <p>E-commerce website UI.</p>
+            </div>
+
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>Modern personal portfolio.</p>
+            </div>
+
+            <div class="card">
+                <h3>Login Page</h3>
+                <p>Responsive authentication page.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p><strong>Email:</strong> batmen9650@gmail.com</p>
+
+        <p><strong>Phone:</strong> 8810452764</p>
+
+        <p><strong>Instagram:</strong> @ultimo_batman</p>
+
+        <a href="mailto:batmen9650@gmail.com" class="btn">Send Email</a>
+
+    </section>
+
+    <footer>
+
+        <h2>Made with  Afzal</h2>
+
+    </footer>
+
+</body>
+
+</html>
